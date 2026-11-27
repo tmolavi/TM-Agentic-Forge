@@ -1,0 +1,32 @@
+name: TM-Agentic-Forge CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test-and-eval:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install pytest
+        run: python -m pip install --upgrade pip pytest
+      - name: Run unit & integration tests
+        run: python -m pytest -v
+      - name: Run 8-suite reproducible evaluation
+        run: python -m tm_forge eval
+      - name: Verify runtime adapter isolation
+        run: |
+          python -m tm_forge check-env --target antigravity
+          python -m tm_forge check-env --target hermes-core --host linux
+          python -m tm_forge check-env --target hermes-desktop --host macos
