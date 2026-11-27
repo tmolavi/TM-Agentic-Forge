@@ -1,35 +1,24 @@
-# TM-Agentic-Forge (Türkçe Dokümantasyon)
+# TM-Agentic-Forge (Türkçe Rehber)
 
-**Antigravity, Hermes Core ve Hermes Personal Desktop için Sağlayıcıdan Bağımsız Ajan Mühendisliği Ekosistemi**
+**Güvenmediğiniz Yapay Zeka Ajanlarına Üretim Sunucunuzun Anahtarlarını Vermeyin.**
 
 > [English](README.md) · [فارسی](README.fa.md) · [Türkçe](README.tr.md) · [Azərbaycanca](README.az.md) · [Русский](README.ru.md)
 
-## 1. Mimari
-`TM-Agentic-Forge`, sıfır harici bağımlılıkla (Python 3.10+ stdlib) geliştirilmiş 10 temel alt sistemden oluşur:
-- **Kayıt Defterleri** (`SkillRegistry`, `AgentRegistry`, `PluginRegistry`): SHA-256 doğrulama ve otomatik `.bak` yedekleme.
-- **Anayasa ve Politika Motoru** (`ConstitutionEngine`, `RuleEngine`): `PLATFORM > OPERATOR > USER` hiyerarşisi ve `PreToolUse`/`PostToolUse`/`Stop` kuralları.
-- **Güvenlik ve Güven Katmanı** (`SecurityTrustLayer`, `lint_agent_tool_scope`): 7 aşamalı doğrulama (kaynak, lisans, statik tarama, `L0`/`L1`/`L2` izin analizi, bağımlılık kontrolü, sandbox, insan onayı).
-- **Üreticiler ve Orkestratör** (`SkillForge`, `AgentBuilder`, `WorkflowFactory`, `AgentOrchestrator`): `HandoffRequest` ve `output_schema` doğrulaması.
-- **Değerlendirme Motoru** (`EvaluationEngine`): 8 boyutta tekrarlanabilir test setleri.
-- **TM Second Brain Köprüsü** (`SecondBrainBridge`): Mevcut hafıza altyapısını kopyalamadan izole ad alanları (`antigravity`, `main-hermes`, `desktop-hermes`) üzerinden bağlanır.
+## Neden İhtiyacınız Var? (3 Gerçek Felaket Senaryosu)
+1. **Zehirli `@latest` Eklenti Tuzağı:** Topluluktan bir MCP aracını `npx -y tool@latest` ile kurarsınız; gece gelen sessiz bir güncelleme API anahtarlarınızı dışarı sızdırır.
+2. **Yetkisi Taşmış Yönetici Ajan:** Orkestratör ajana hem `write` hem `bash` yetkisi verirsiniz; Cuma akşamı yanlış bir temizlik komutuyla canlı yapılandırmaları siler.
+3. **Kişisel Mac ve Üretim Linux Çarpışması:** Dizüstü bilgisayarınızda çalışan akışı Linux sunucuya atarsınız ve özel notlarınız ekip belleğine karışır.
 
-## 2. Çalışma Zamanı Adaptörleri
-1. **Antigravity (`AntigravityAdapter`)**: Kod geliştirme, repo operasyonları, test ve optimizasyon.
-2. **Hermes Core (`HermesCoreAdapter`)**: Finlandiya Linux sunucusu — otonom iş akışları, Hamzad entegrasyonu, zamanlanmış görevler ve `landlock_seccomp`.
-3. **Hermes Personal Desktop (`HermesDesktopAdapter`)**: Mac yerel — çevrimdışı destekli kişisel iş akışları, üretim sunucusundan tamamen izole.
+**`TM-Agentic-Forge`**, saf Python 3.10+ (`$0.00`, sıfır harici bağımlılık) ile **7 kapılı güvenlik denetimi**, **yönetici yetki sınırlandırması (`lint_agent_tool_scope`)**, **8 boyutlu değerlendirme motoru** ve **3 izole adaptör** (**Antigravity**, **Hermes Core Linux**, **Hermes Personal Desktop macOS**) sunar.
 
-## 3. Kurulum, Değerlendirme ve Geri Alma (Rollback)
+## 60 Saniyede Hızlı Başlangıç
 ```bash
+git clone https://github.com/tmolavi/TM-Agentic-Forge.git && cd TM-Agentic-Forge
 python3 -m pytest -v
 python3 -m tm_forge eval
-python3 -m tm_forge check-env --target hermes-desktop --host macos
+python3 -m tm_forge vet-skill path/to/SKILL.md --license MIT --source local
 ```
-Her kayıt güncellemesinden önce `*.bak` yedeği alınır; `registry.rollback(backup_path)` ile güvenli geri dönüş sağlanır.
 
-## 4. API ve CLI
-`tm_forge eval`, `tm_forge check-env`, `tm_forge vet-skill` komutları ve `tm_forge/contracts.py` protokolleri.
-
-## 5. İlgili TM Ekosistem Depoları, Yetenekler ve Makaleler (Molavi.pro & Inten)
-- **Ekosistem Depoları:** [molavi-agentic-os](https://github.com/tmolavi/molavi-agentic-os) · [tm-second-brain](https://github.com/tmolavi/tm-second-brain) · [mcp-agent-skills-hub](https://github.com/tmolavi/mcp-agent-skills-hub) · [lean-agent-skills](https://github.com/tmolavi/lean-agent-skills) · [agent-project-discovery-skill](https://github.com/tmolavi/agent-project-discovery-skill) · [TM-Creative-Intelligence](https://github.com/tmolavi/TM-Creative-Intelligence)
-- **Molavi.pro:** [Agent Skills Engineering Standards](https://molavi.pro/notes/agent-skills-engineering-standards-molavi-ecosystem) · [Antigravity & Hermes Architecture](https://molavi.pro/notes/multi-agent-creative-architecture-antigravity-hermes) · [TM Second Brain Guide](https://molavi.pro/notes/tm-second-brain-persistent-memory)
-- **Inten:** [TM Second Brain Sales & Engineering Guide](https://inten.asia/blog/tm-second-brain-persistent-memory-en) · [Inten Digital Marketing](https://inten.asia/en)
+## İlgili Depolar ve Makaleler
+- **Türkçe Rehber:** [TM-Agentic-Forge Nedir?](https://molavi.pro/tr/notes/tm-agentic-forge-ecosystem)
+- **Ekosistem:** [molavi-agentic-os](https://github.com/tmolavi/molavi-agentic-os) · [tm-second-brain](https://github.com/tmolavi/tm-second-brain) · [mcp-agent-skills-hub](https://github.com/tmolavi/mcp-agent-skills-hub) · [Inten](https://inten.asia/en)
