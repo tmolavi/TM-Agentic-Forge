@@ -25,3 +25,8 @@ python3 -m tm_forge eval
 python3 -m tm_forge check-env --target hermes-core --host linux
 ```
 Перед каждым изменением реестра создаётся снимок `*.bak`; восстановление выполняется через `registry.rollback(backup_path)`.
+
+## 4. Связанные репозитории, навыки и статьи (Molavi.pro и Inten)
+- **Репозитории экосистемы:** [molavi-agentic-os](https://github.com/tmolavi/molavi-agentic-os) · [tm-second-brain](https://github.com/tmolavi/tm-second-brain) · [mcp-agent-skills-hub](https://github.com/tmolavi/mcp-agent-skills-hub) · [lean-agent-skills](https://github.com/tmolavi/lean-agent-skills) · [agent-project-discovery-skill](https://github.com/tmolavi/agent-project-discovery-skill) · [TM-Creative-Intelligence](https://github.com/tmolavi/TM-Creative-Intelligence)
+- **Molavi.pro:** [Agent Skills Engineering Standards](https://molavi.pro/notes/agent-skills-engineering-standards-molavi-ecosystem) · [Antigravity & Hermes Architecture](https://molavi.pro/notes/multi-agent-creative-architecture-antigravity-hermes) · [TM Second Brain Guide](https://molavi.pro/notes/tm-second-brain-persistent-memory)
+- **Inten:** [TM Second Brain Guide](https://inten.asia/blog/tm-second-brain-persistent-memory-en) · [Inten Digital Marketing](https://inten.asia/en)

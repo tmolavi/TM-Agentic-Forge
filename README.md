@@ -90,6 +90,28 @@ python3 -m tm_forge check-env --target hermes-desktop --host macos
 
 ---
 
+## Related TM Ecosystem Repositories, Skills & Articles
+
+### Ecosystem Repositories & Skill Tools
+- [**`molavi-agentic-os`**](https://github.com/tmolavi/molavi-agentic-os) — Flagship TM AI Agent Toolkit (12 specialist agents, 24 skills, `TaskQueue`, Permission-Slip, Foreman verification).
+- [**`tm-second-brain`**](https://github.com/tmolavi/tm-second-brain) — Local-first `$0.00` persistent memory & MCP server (integrated via `SecondBrainBridge`).
+- [**`mcp-agent-skills-hub`**](https://github.com/tmolavi/mcp-agent-skills-hub) — Curated distribution hub for reusable `SKILL.md` skills and MCP templates.
+- [**`lean-agent-skills`**](https://github.com/tmolavi/lean-agent-skills) — Token-efficient, low-context agent skills.
+- [**`agent-project-discovery-skill`**](https://github.com/tmolavi/agent-project-discovery-skill) — Startup & context discovery skill for coding agents.
+- [**`TM-Creative-Intelligence`**](https://github.com/tmolavi/TM-Creative-Intelligence) — Universal creative, design & visual intelligence skill ecosystem.
+- [**`hamzad-ai-gateway-resources`**](https://github.com/tmolavi/hamzad-ai-gateway-resources) — Enterprise AI gateway & routing specifications.
+
+### Articles & Architecture Guides (Molavi.pro & Inten)
+- **Molavi.pro:** [Agent Skills Engineering Standards in the Molavi Ecosystem](https://molavi.pro/notes/agent-skills-engineering-standards-molavi-ecosystem)
+- **Molavi.pro:** [Multi-Agent Architecture: Antigravity & Hermes](https://molavi.pro/notes/multi-agent-creative-architecture-antigravity-hermes)
+- **Molavi.pro:** [TM Second Brain: Persistent Memory for Humans and AI Agents](https://molavi.pro/notes/tm-second-brain-persistent-memory)
+- **Molavi.pro:** [MCP Agent Skills Hub Curation](https://molavi.pro/notes/mcp-agent-skills-hub-curation)
+- **Molavi.pro:** [Lean Agent Skills & Context Efficiency](https://molavi.pro/notes/lean-agent-skills-context-efficiency)
+- **Molavi.pro:** [Agent Project Discovery Before Editing](https://molavi.pro/notes/agent-project-discovery-before-editing)
+- **Inten:** [Why Your AI Sales & Engineering Stack Forgets Everything Overnight—And How TM Second Brain Fixes It at $0.00](https://inten.asia/blog/tm-second-brain-persistent-memory-en) · [Inten Digital Marketing Agency](https://inten.asia/en)
+
+---
+
 ## License
 
 - Original `TM-Agentic-Forge` code: **MIT License** ([LICENSE](LICENSE))

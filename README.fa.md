@@ -33,3 +33,8 @@ python3 -m tm_forge check-env --target hermes-core --host linux
 
 ## ۵. مشخصات API و CLI
 دستورات CLI: `tm_forge eval`، `tm_forge check-env` و `tm_forge vet-skill`. قراردادهای اصلی در `tm_forge/contracts.py` تعریف شده‌اند.
+
+## ۶. مخازن مرتبط اکوسیستم، مهارت‌ها و مقالات (Molavi.pro و Inten)
+- **مخازن و ابزارهای مهارت:** [molavi-agentic-os](https://github.com/tmolavi/molavi-agentic-os) · [tm-second-brain](https://github.com/tmolavi/tm-second-brain) · [mcp-agent-skills-hub](https://github.com/tmolavi/mcp-agent-skills-hub) · [lean-agent-skills](https://github.com/tmolavi/lean-agent-skills) · [agent-project-discovery-skill](https://github.com/tmolavi/agent-project-discovery-skill) · [TM-Creative-Intelligence](https://github.com/tmolavi/TM-Creative-Intelligence) · [hamzad-ai-gateway-resources](https://github.com/tmolavi/hamzad-ai-gateway-resources)
+- **مقالات Molavi.pro:** [استانداردهای مهندسی مهارت‌های عامل](https://molavi.pro/notes/agent-skills-engineering-standards-molavi-ecosystem) · [معماری چندعاملی Antigravity و Hermes](https://molavi.pro/notes/multi-agent-creative-architecture-antigravity-hermes) · [حافظه ماندگار TM Second Brain](https://molavi.pro/notes/tm-second-brain-persistent-memory) · [کوریتر مخزن مهارت‌های MCP](https://molavi.pro/notes/mcp-agent-skills-hub-curation) · [مهارت‌های سبک و بهینه](https://molavi.pro/notes/lean-agent-skills-context-efficiency)
+- **اینتن (Inten):** [راهنمای معماری حافظه در فروش و مهندسی هوش مصنوعی](https://inten.asia/blog/tm-second-brain-persistent-memory-en) · [آژانس دیجیتال مارکتینگ اینتن](https://inten.asia/en)
