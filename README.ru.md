@@ -22,3 +22,11 @@ python3 -m tm_forge vet-skill path/to/SKILL.md --license MIT --source local
 ## Связанные репозитории и статьи
 - **Экосистема:** [molavi-agentic-os](https://github.com/tmolavi/molavi-agentic-os) · [tm-second-brain](https://github.com/tmolavi/tm-second-brain) · [mcp-agent-skills-hub](https://github.com/tmolavi/mcp-agent-skills-hub)
 - **Статьи:** [TM-Agentic-Forge Guide (EN)](https://molavi.pro/notes/tm-agentic-forge-ecosystem) · [TM Second Brain Guide](https://molavi.pro/notes/tm-second-brain-persistent-memory) · [Inten](https://inten.asia/en)
+
+<!-- ECOSYSTEM_INTEGRATION_START -->
+## Архитектура и интеграция в экосистему
+
+- **Ecosystem Layer**: `Layer 3: Agent Engineering`
+- **Role**: Обеспечивает разработку агентов, оценку, тестирование безопасности/политик и инструменты навыков, совместимые с `molavi-agentic-os`.
+- **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
+<!-- ECOSYSTEM_INTEGRATION_END -->

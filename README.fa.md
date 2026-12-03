@@ -36,3 +36,11 @@ python3 -m tm_forge vet-skill path/to/SKILL.md --license MIT --source local
 - **مقاله جامع فارسی:** [TM-Agentic-Forge چیست؟ چطور ارتش ایجنت‌های امن بسازیم؟](https://molavi.pro/fa/notes/tm-agentic-forge-ecosystem)
 - **مخازن:** [molavi-agentic-os](https://github.com/tmolavi/molavi-agentic-os) · [tm-second-brain](https://github.com/tmolavi/tm-second-brain) · [mcp-agent-skills-hub](https://github.com/tmolavi/mcp-agent-skills-hub) · [lean-agent-skills](https://github.com/tmolavi/lean-agent-skills) · [TM-Creative-Intelligence](https://github.com/tmolavi/TM-Creative-Intelligence)
 - **مقالات دیگر:** [استانداردهای مهارت‌های عامل](https://molavi.pro/notes/agent-skills-engineering-standards-molavi-ecosystem) · [حافظه ماندگار TM Second Brain](https://molavi.pro/fa/notes/tm-second-brain-persistent-memory) · [راهنمای اینتن](https://inten.asia/blog/tm-second-brain-persistent-memory-en)
+
+<!-- ECOSYSTEM_INTEGRATION_START -->
+## معماری و یکپارچه‌سازی در اکوسیستم
+
+- **Ecosystem Layer**: `Layer 3: Agent Engineering`
+- **Role**: ابزارهای توسعه، ارزیابی، تست امنیت و سیاست ایجنت‌ها و مهارت‌های قابل‌استفاده مجدد را هم‌راستا با `molavi-agentic-os` فراهم می‌کند.
+- **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
+<!-- ECOSYSTEM_INTEGRATION_END -->
