@@ -21,3 +21,11 @@ python3 -m tm_forge eval
 ## Əlaqəli Repolar və Məqalələr
 - **Azərbaycanca Məqalə:** [TM-Agentic-Forge Nədir?](https://molavi.pro/az/notes/tm-agentic-forge-ecosystem)
 - **Ekosistem:** [molavi-agentic-os](https://github.com/tmolavi/molavi-agentic-os) · [tm-second-brain](https://github.com/tmolavi/tm-second-brain) · [mcp-agent-skills-hub](https://github.com/tmolavi/mcp-agent-skills-hub) · [Inten](https://inten.asia/en)
+
+<!-- ECOSYSTEM_INTEGRATION_START -->
+## Memarlıq və Ekosistem İnteqrasiyası
+
+- **Ecosystem Layer**: `Layer 3: Agent Engineering`
+- **Role**: `molavi-agentic-os` ilə uyğun agent inkişafı, qiymətləndirmə, siyasət/təhlükəsizlik testləri və təkrar istifadə olunan bacarıq alətləri təqdim edir.
+- **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
+<!-- ECOSYSTEM_INTEGRATION_END -->

@@ -125,3 +125,11 @@ python3 -m tm_forge check-env --target hermes-desktop --host macos
 
 - Original `TM-Agentic-Forge` code: **MIT License** ([LICENSE](LICENSE))
 - Third-party patterns & attributions: See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). No third-party source code is relicensed without permission.
+
+<!-- ECOSYSTEM_INTEGRATION_START -->
+## Architecture & Ecosystem Integration
+
+- **Ecosystem Layer**: `Layer 3: Agent Engineering`
+- **Role**: Provides agent development, evaluation harnesses, policy/security testing, and reusable skill tooling aligned with `molavi-agentic-os`.
+- **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
+<!-- ECOSYSTEM_INTEGRATION_END -->
